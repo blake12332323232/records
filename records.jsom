@@ -1,49 +1,217 @@
-{
-  "law_enforcement": {
-    "police_records": [
-      { "action": "create", "label": "Written Warning", "type": "record" },
-      { "action": "create", "label": "Citation", "type": "record" },
-      { "action": "create", "label": "Arrest", "type": "record" },
-      { "action": "create", "label": "Warrant", "type": "record" },
-      { "action": "create", "label": "BOLO", "type": "record" },
-      { "action": "create", "label": "Trespass Notice", "type": "record" },
-      { "action": "create", "label": "Missing Person", "type": "record" },
-      { "action": "create", "label": "Baker Act Record", "type": "record" }
-    ],
-    "police_reports": [
-      { "action": "create", "label": "Incident Report", "type": "report" },
-      { "action": "create", "label": "Arrest Report", "type": "report" },
-      { "action": "create", "label": "Crash Report", "type": "report" },
-      { "action": "create", "label": "Tow Report", "type": "report" },
-      { "action": "create", "label": "Use of Force Report", "type": "report" },
-      { "action": "create", "label": "Pursuit Report", "type": "report" },
-      { "action": "create", "label": "Supplemental Report", "type": "report" }
-    ]
+[
+  {
+    "recordTypeId": 1,
+    "id": -1,
+    "name": "Written Warning",
+    "type": 1,
+    "sections": []
   },
-  "jfrd": {
-    "fire_records": [
-      { "action": "create", "label": "Fire Inspection Record", "type": "record" },
-      { "action": "create", "label": "Fire Code Violation Record", "type": "record" },
-      { "action": "create", "label": "Hydrant Inspection Record", "type": "record" },
-      { "action": "create", "label": "Building Pre-Plan Record", "type": "record" },
-      { "action": "create", "label": "Fire Alarm Registration Record", "type": "record" }
-    ],
-    "fire_reports": [
-      { "action": "create", "label": "Fire Incident Report", "type": "report" },
-      { "action": "create", "label": "Medical Report (PCR)", "type": "report" },
-      { "action": "create", "label": "Supplemental Report", "type": "report" }
-    ]
+  {
+    "recordTypeId": 2,
+    "id": -1,
+    "name": "Citation",
+    "type": 1,
+    "sections": []
   },
-  "dmv": {
-    "dmv_records": [
-      { "action": "create", "label": "Civilian (Creator)", "type": "record" },
-      { "action": "create", "label": "Driver License Record", "type": "record" },
-      { "action": "create", "label": "Commercial Drivers License Record", "type": "record" },
-      { "action": "create", "label": "Hunting License", "type": "record" },
-      { "action": "create", "label": "Vehicle Registration Record", "type": "record" },
-      { "action": "create", "label": "Insurance Record", "type": "record" },
-      { "action": "create", "label": "Firearm License Record", "type": "record" },
-      { "action": "create", "label": "Vehicle Title Record", "type": "record" }
-    ]
+  {
+    "recordTypeId": 3,
+    "id": -1,
+    "name": "Arrest",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 4,
+    "id": -1,
+    "name": "Warrant",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 5,
+    "id": -1,
+    "name": "BOLO",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 6,
+    "id": -1,
+    "name": "Trespass Notice",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 7,
+    "id": -1,
+    "name": "Missing Person",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 8,
+    "id": -1,
+    "name": "Baker Act Record",
+    "type": 1,
+    "sections": []
+  },
+
+  {
+    "recordTypeId": 9,
+    "id": -1,
+    "name": "Incident Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 10,
+    "id": -1,
+    "name": "Arrest Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 11,
+    "id": -1,
+    "name": "Crash Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 12,
+    "id": -1,
+    "name": "Tow Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 13,
+    "id": -1,
+    "name": "Use of Force Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 14,
+    "id": -1,
+    "name": "Pursuit Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 15,
+    "id": -1,
+    "name": "Supplemental Report",
+    "type": 2,
+    "sections": []
+  },
+
+  {
+    "recordTypeId": 16,
+    "id": -1,
+    "name": "Fire Inspection Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 17,
+    "id": -1,
+    "name": "Fire Code Violation Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 18,
+    "id": -1,
+    "name": "Hydrant Inspection Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 19,
+    "id": -1,
+    "name": "Building Pre-Plan Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 20,
+    "id": -1,
+    "name": "Fire Alarm Registration Record",
+    "type": 1,
+    "sections": []
+  },
+
+  {
+    "recordTypeId": 21,
+    "id": -1,
+    "name": "Fire Incident Report",
+    "type": 2,
+    "sections": []
+  },
+  {
+    "recordTypeId": 22,
+    "id": -1,
+    "name": "Medical Report (PCR)",
+    "type": 2,
+    "sections": []
+  },
+
+  {
+    "recordTypeId": 23,
+    "id": -1,
+    "name": "Civilian Profile",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 24,
+    "id": -1,
+    "name": "Driver License Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 25,
+    "id": -1,
+    "name": "Commercial Driver License Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 26,
+    "id": -1,
+    "name": "Hunting License",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 27,
+    "id": -1,
+    "name": "Vehicle Registration Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 28,
+    "id": -1,
+    "name": "Insurance Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 29,
+    "id": -1,
+    "name": "Firearm License Record",
+    "type": 1,
+    "sections": []
+  },
+  {
+    "recordTypeId": 30,
+    "id": -1,
+    "name": "Vehicle Title Record",
+    "type": 1,
+    "sections": []
   }
-}
+]
+

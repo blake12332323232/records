@@ -1,0 +1,49 @@
+{
+  "law_enforcement": {
+    "police_records": [
+      { "action": "create", "label": "Written Warning", "type": "record" },
+      { "action": "create", "label": "Citation", "type": "record" },
+      { "action": "create", "label": "Arrest", "type": "record" },
+      { "action": "create", "label": "Warrant", "type": "record" },
+      { "action": "create", "label": "BOLO", "type": "record" },
+      { "action": "create", "label": "Trespass Notice", "type": "record" },
+      { "action": "create", "label": "Missing Person", "type": "record" },
+      { "action": "create", "label": "Baker Act Record", "type": "record" }
+    ],
+    "police_reports": [
+      { "action": "create", "label": "Incident Report", "type": "report" },
+      { "action": "create", "label": "Arrest Report", "type": "report" },
+      { "action": "create", "label": "Crash Report", "type": "report" },
+      { "action": "create", "label": "Tow Report", "type": "report" },
+      { "action": "create", "label": "Use of Force Report", "type": "report" },
+      { "action": "create", "label": "Pursuit Report", "type": "report" },
+      { "action": "create", "label": "Supplemental Report", "type": "report" }
+    ]
+  },
+  "jfrd": {
+    "fire_records": [
+      { "action": "create", "label": "Fire Inspection Record", "type": "record" },
+      { "action": "create", "label": "Fire Code Violation Record", "type": "record" },
+      { "action": "create", "label": "Hydrant Inspection Record", "type": "record" },
+      { "action": "create", "label": "Building Pre-Plan Record", "type": "record" },
+      { "action": "create", "label": "Fire Alarm Registration Record", "type": "record" }
+    ],
+    "fire_reports": [
+      { "action": "create", "label": "Fire Incident Report", "type": "report" },
+      { "action": "create", "label": "Medical Report (PCR)", "type": "report" },
+      { "action": "create", "label": "Supplemental Report", "type": "report" }
+    ]
+  },
+  "dmv": {
+    "dmv_records": [
+      { "action": "create", "label": "Civilian (Creator)", "type": "record" },
+      { "action": "create", "label": "Driver License Record", "type": "record" },
+      { "action": "create", "label": "Commercial Drivers License Record", "type": "record" },
+      { "action": "create", "label": "Hunting License", "type": "record" },
+      { "action": "create", "label": "Vehicle Registration Record", "type": "record" },
+      { "action": "create", "label": "Insurance Record", "type": "record" },
+      { "action": "create", "label": "Firearm License Record", "type": "record" },
+      { "action": "create", "label": "Vehicle Title Record", "type": "record" }
+    ]
+  }
+}
